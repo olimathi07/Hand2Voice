@@ -1,0 +1,16 @@
+0 Hello
+1 yes
+2 no
+3 Thank you
+4 iloveyou
+5 Peace
+6 telephone
+7 Good luck
+8 Good bye
+9 okey
+10 very good
+
+11 loser
+12 down
+13 pain
+14 understand
